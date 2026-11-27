@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "G9nZvLUWutg=",
+  "dgSpecHash": "7eeRAo9Zryk=",
   "success": true,
-  "projectFilePath": "/home/lime/RiderProjects/Library_API_plus_Avalonia/LibraryTasks/LibraryTasks.csproj",
+  "projectFilePath": "/home/lime/RiderProjects/Library_API_plus_Avalonia/Library.Data/Library.Data.csproj",
   "expectedPackageFiles": [
     "/home/lime/.nuget/packages/dotnetenv/3.2.0/dotnetenv.3.2.0.nupkg.sha512",
     "/home/lime/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",

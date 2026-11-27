@@ -22,7 +22,7 @@ namespace LibraryTasks.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("LibraryTasks.Models.Author", b =>
+            modelBuilder.Entity("Library.Data.Models.Author", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -48,7 +48,7 @@ namespace LibraryTasks.Migrations
                     b.ToTable("Authors");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Book", b =>
+            modelBuilder.Entity("Library.Data.Models.Book", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -82,7 +82,7 @@ namespace LibraryTasks.Migrations
                     b.ToTable("Books");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Feedback", b =>
+            modelBuilder.Entity("Library.Data.Models.Feedback", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -110,7 +110,7 @@ namespace LibraryTasks.Migrations
                     b.ToTable("Feedbacks");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Issuance", b =>
+            modelBuilder.Entity("Library.Data.Models.Issuance", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -140,7 +140,7 @@ namespace LibraryTasks.Migrations
                     b.ToTable("Issuances");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.User", b =>
+            modelBuilder.Entity("Library.Data.Models.User", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -170,9 +170,9 @@ namespace LibraryTasks.Migrations
                     b.ToTable("Users");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Book", b =>
+            modelBuilder.Entity("Library.Data.Models.Book", b =>
                 {
-                    b.HasOne("LibraryTasks.Models.Author", "Author")
+                    b.HasOne("Library.Data.Models.Author", "Author")
                         .WithMany("Books")
                         .HasForeignKey("AuthorId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -181,15 +181,15 @@ namespace LibraryTasks.Migrations
                     b.Navigation("Author");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Feedback", b =>
+            modelBuilder.Entity("Library.Data.Models.Feedback", b =>
                 {
-                    b.HasOne("LibraryTasks.Models.Book", "Book")
+                    b.HasOne("Library.Data.Models.Book", "Book")
                         .WithMany("Feedbacks")
                         .HasForeignKey("BookId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("LibraryTasks.Models.User", "User")
+                    b.HasOne("Library.Data.Models.User", "User")
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -200,12 +200,12 @@ namespace LibraryTasks.Migrations
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Author", b =>
+            modelBuilder.Entity("Library.Data.Models.Author", b =>
                 {
                     b.Navigation("Books");
                 });
 
-            modelBuilder.Entity("LibraryTasks.Models.Book", b =>
+            modelBuilder.Entity("Library.Data.Models.Book", b =>
                 {
                     b.Navigation("Feedbacks");
                 });

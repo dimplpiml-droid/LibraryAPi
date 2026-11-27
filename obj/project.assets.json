@@ -6754,11 +6754,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/lime/RiderProjects/Library_API_plus_Avalonia/LibraryTasks/LibraryTasks.csproj",
-      "projectName": "LibraryTasks",
-      "projectPath": "/home/lime/RiderProjects/Library_API_plus_Avalonia/LibraryTasks/LibraryTasks.csproj",
+      "projectUniqueName": "/home/lime/RiderProjects/Library_API_plus_Avalonia/Library.Data/Library.Data.csproj",
+      "projectName": "Library.Data",
+      "projectPath": "/home/lime/RiderProjects/Library_API_plus_Avalonia/Library.Data/Library.Data.csproj",
       "packagesPath": "/home/lime/.nuget/packages/",
-      "outputPath": "/home/lime/RiderProjects/Library_API_plus_Avalonia/LibraryTasks/obj/",
+      "outputPath": "/home/lime/RiderProjects/Library_API_plus_Avalonia/Library.Data/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/lime/.nuget/NuGet/NuGet.Config"
